@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "org.kde.customcontrol",
+        "Name": "Central de Controle Rápido",
+        "Description": "Controle de brilho, volume e energia.",
+        "Icon": "preferences-system-power",
+        "Authors": [
+            { "Name": "Assistente AI" }
+        ],
+        "Category": "Utilities",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
+

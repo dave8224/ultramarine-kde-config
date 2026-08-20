@@ -1,0 +1,22 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "luisbocanegra17b@gmail.com",
+                "Name": "Luis Bocanegra"
+            }
+        ],
+        "BugReportUrl": "https://github.com/luisbocanegra/plasma-panel-colorizer-islands-separator/issues",
+        "Category": "Utilities",
+        "Description": "Separator to create Panel Colorizer widget islands",
+        "Icon": "filename-divider",
+        "Id": "luisbocanegra.panel.colorizer.islands.separator",
+        "License": "GPLv3",
+        "Name": "Panel Colorizer Islands Separator",
+        "Website": "https://github.com/luisbocanegra/plasma-panel-colorizer-islands-separator",
+        "Version": "0.1.0"
+    },
+    "Keywords": "separator",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
